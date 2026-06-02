@@ -1,0 +1,14 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "VhKHRFlCXBOVIoO7mV26B"
+uri = "file://artifacts/clozes/public/images/hero-scan.png"
+type = "image"
+title = "Futuristic AI body fit scan"
+
+[[generated]]
+id = "QBjktWwiFCxN6uui48oPq"
+uri = "file://artifacts/clozes/public/images/vision-fashion.png"
+type = "image"
+title = "Digital fashion virtual identity"
